@@ -1,7 +1,7 @@
 # Conditions Générales d'Utilisation du Bot Discord Ari
 
 
-## Conditions Générales d'Utilisation (CGU)
+## Conditions Générales d'Utilisation (CGU) 
 
 ### 1. Introduction
 
